@@ -35,6 +35,8 @@ export default function Concepts() {
         <Card title="6. Join the Bootcamp" emoji="⚡">
           <RegistrationForm />
         </Card>
+
+        
       </Grid>
     </Container>
   );

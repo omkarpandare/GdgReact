@@ -5,6 +5,7 @@ const gdgPillars = [
   { emoji: "🤝", title: "Connect", description: "Meet local developers and learn about the Google developer ecosystem." },
   { emoji: "📚", title: "Learn",   description: "Participate in hands-on workshops and technical talks." },
   { emoji: "🚀", title: "Grow",    description: "Apply your knowledge to build real projects and advance your career." },
+  { emoji:"emoji" , title:"tp" , description:"tpewffw"},
 ];
 
 export default function About() {
