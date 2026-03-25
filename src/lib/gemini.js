@@ -5,7 +5,7 @@ const apiKey = import.meta.env.VITE_GEMINI_API_KEY || "PASTE_YOUR_API_KEY_HERE";
 const ai = new GoogleGenAI({ apiKey: apiKey });
 
 export async function generateQuizQuestions(topic) {
-  const prompt = `Create a 1-question multiple choice quiz about: ${topic}.
+  const prompt = `Create a 10-question multiple choice quiz about: ${topic}.
 Return ONLY a valid JSON array of objects. Do NOT wrap it in markdown block quotes (\`\`\`json).
 Each object MUST have this exact structure:
 {
